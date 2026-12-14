@@ -8,6 +8,15 @@ Aplikacja na Androida z mojej pracy inżynierskiej. Steruje domowym systemem och
 - podgląd z kamery na żywo i sterowanie jej położeniem (przytrzymanie strzałki = ciągły ruch serwa),
 - przeglądanie i odtwarzanie zapisanych nagrań,
 - tryb ciemny, link `roomguard://start` rozbrajający alarm.
+  
+## Demo
+Działanie aplikacji – ekran główny, podgląd z kamery ze sterowaniem, status pomieszczenia i zapisane nagrania:
+
+https://github.com/user-attachments/assets/8e4ccae6-c82c-4893-bd64-551059d8f6ed
+
+Sprzęt – kamera na uchwycie z serwomechanizmami, sterowana z aplikacji:
+
+https://github.com/user-attachments/assets/4703f277-8fc0-4ae1-8c83-1eebeb6dbc75
 
 ## Technologie
 Kotlin, Android Views + ViewBinding, Material Components, OkHttp, WebView, VideoView. minSdk 24, targetSdk 35.
