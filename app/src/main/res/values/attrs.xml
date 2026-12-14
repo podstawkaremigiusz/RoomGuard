@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="appWindowBackground" format="color" />
+    <attr name="contourColor" format="color" />
+    <attr name="contourBackgroundColor" format="color" />
+</resources>

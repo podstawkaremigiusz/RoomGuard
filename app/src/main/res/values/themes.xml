@@ -1,0 +1,28 @@
+<resources>
+    <!-- Base Light Theme -->
+    <style name="Theme.Inzynierka.Light" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+    <!-- Light Alarm Theme -->
+    <style name="Theme.Inzynierka.Light.Alarm" parent="Theme.Inzynierka.Light">
+        <item name="colorPrimary">@color/alarm_primary</item>
+    </style>
+
+    <!-- Base Dark Theme -->
+    <style name="Theme.Inzynierka.Dark" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_blue</item>
+        <item name="colorPrimaryDark">@color/neon_blue_dark</item>
+        <item name="colorAccent">@color/neon_blue_accent</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+    </style>
+
+    <!-- Dark Alarm Theme -->
+    <style name="Theme.Inzynierka.Dark.Alarm" parent="Theme.Inzynierka.Dark">
+        <item name="colorPrimary">@color/alarm_primary</item>
+    </style>
+
+</resources>

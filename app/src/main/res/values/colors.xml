@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Theme Colors (Light) -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent">#03A9F4</color>
+    <color name="primary_text">#212121</color>
+    <color name="secondary_text">#757575</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="dark_background">#121212</color>
+    <color name="neon_blue">#03A9F4</color>
+    <color name="neon_blue_dark">#0288D1</color>
+    <color name="neon_blue_accent">#03A9F4</color>
+
+    <!-- Alarm Theme Colors -->
+    <color name="alarm_primary">#F44336</color>
+    <color name="alarm_primary_dark">#D32F2F</color>
+    <color name="alarm_accent">#FF5252</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
